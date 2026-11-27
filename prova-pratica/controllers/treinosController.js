@@ -31,9 +31,9 @@ function criar(req, res) {
 
     const resultado = service.criarTreino(req.body);
 
-    if (resultado.erro !== undefined) {
-        return res.status(400).json({ erro: resultado.erro });
-    }
+   // if (resultado.erro !== undefined) {
+     //   return res.status(400).json({ erro: resultado.erro });
+  // }
     res.status(201).json(resultado.treino);
 }
 
