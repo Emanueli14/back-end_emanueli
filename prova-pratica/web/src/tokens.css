@@ -1,39 +1,28 @@
 
-/* =====================================================================
-   tokens.css
-   Arquivo de cores, formas, fontes e espaçamentos do projeto.
-   ===================================================================== */
 
 :root {
-
-  --cor-primaria: #2563eb;
+  --cor-primaria: #DC2626;
   --cor-primaria-texto: #ffffff;
 
-  --cor-secundaria: #eff6ff;
+  --cor-secundaria: #262930;
 
-  --cor-fundo: #f8fafc;
-  --cor-superficie: #ffffff;
+  --cor-fundo: #0f1115;
+  --cor-superficie: #181a20;
 
-  --cor-texto: #1e293b;
-  --cor-texto-suave: #64748b;
-  --cor-borda: #e2e8f0;
+  --cor-texto: #f3f4f6;
+  --cor-texto-suave: #9ca3af;
+  --cor-borda: #2b303b;
 
-  --cor-sucesso: #15803d;
-  --cor-erro: #dc2626;
-  --cor-aviso: #d97706;
+  --cor-sucesso: #22c55e;
+  --cor-erro: #DC2626;
+  --cor-aviso: #f59e0b;
 
-
-  --raio-borda: 12px;
+  --raio-borda: 14px;
   --raio-botao: 8px;
+  --sombra: 0 8px 24px rgba(0, 0, 0, 0.45);
 
-  --sombra: 0 2px 8px rgba(15, 23, 42, 0.08);
-
-
-  --fonte: sans-serif;
-
-  --tamanho-base: 16px;
+  --fonte: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --tamanho-base: 15px;
   --tamanho-titulo: 1.5rem;
-
-
-  --espacamento: 16px;
+  --espacamento: 20px;
 }
